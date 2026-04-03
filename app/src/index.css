@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #1a1c16;
+  color: #d4cfc0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Leaflet popup override for earthy dark theme */
+.leaflet-popup-content-wrapper {
+  background: #2a2d22 !important;
+  color: #d4cfc0 !important;
+  border-radius: 8px !important;
+  border: 1px solid #4a4d3e !important;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5) !important;
+}
+
+.leaflet-popup-tip {
+  background: #2a2d22 !important;
+}
+
+.leaflet-popup-close-button {
+  color: #8b8470 !important;
+}
